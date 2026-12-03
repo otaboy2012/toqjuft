@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="toq jup"/>
+        <attribute name="authors" value="lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 03:55:28 PM"/>
+        <attribute name="created" value="bGVub3ZvO1dJTi00TzgwTDFBMUlJVDsyMDI2LTEyLTAzOzAzOjIyOjIxIFBNOzI5MTY="/>
+        <attribute name="edited" value="bGVub3ZvO1dJTi00TzgwTDFBMUlJVDsyMDI2LTEyLTAzOzAzOjU1OjI4IFBNOzE7MzAzNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <if expression="n % 2==1">
+                <then>
+                    <output expression="&quot;toq son &quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;juft son &quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
